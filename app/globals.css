@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 33% 97%;
+  --foreground: 210 17% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 210 17% 12%;
+  --primary: 162 72% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 214 35% 18%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 38 26% 91%;
+  --muted-foreground: 215 13% 38%;
+  --accent: 25 94% 55%;
+  --accent-foreground: 210 17% 12%;
+  --destructive: 0 84% 44%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 18% 84%;
+  --input: 214 18% 84%;
+  --ring: 162 72% 28%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+.shell-grid {
+  background-image:
+    linear-gradient(rgba(33, 53, 71, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(33, 53, 71, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
